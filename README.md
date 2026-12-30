@@ -30,9 +30,9 @@ Overall score: **3.3 / 10**
 
 Lowest-scoring checks:
 
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (-1/10) — No tokens found
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (2/10) — Found 4/18 approved changesets -- score normalized to 2
-- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -51,12 +51,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 8 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 10 | 0 | 1 | 0 |
-| 360d | 2026-01-03 | 0 | 1 | 11 | 1 | 3 | 2 |
-| last720d | 2025-01-08 | 0 | 1 | 11 | 1 | 4 | 3 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 8 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 10 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 10 | 0 | 1 | 0 |
+| 360d | 2026-01-04 | 0 | 1 | 11 | 1 | 3 | 2 |
+| last720d | 2025-01-09 | 0 | 1 | 11 | 1 | 4 | 3 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for node-xml2js lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:20:49Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:45:29Z._
